@@ -37,6 +37,36 @@ The goal of GameScope is to make player feedback easier to understand for develo
 * Protected analytics endpoints.
 * Persistent login sessions across page refreshes.
 
+## Screenshots
+
+### Home and Game Discovery
+
+The GameScope homepage features highlighted games, a searchable game library, and an overview of the project.
+
+![GameScope Home Page](screenshots/home1.png)
+
+![Game Library and About Section](screenshots/home2.png)
+
+### Game Details and Community Reviews
+
+Explore individual game pages, game information, and community-submitted reviews with machine learning-powered sentiment predictions.
+
+![Mouse Game Details](screenshots/game-details.png)
+
+![Monkey Atoll Details](screenshots/game-details2.png)
+
+![Community Reviews and Sentiment Analysis](screenshots/community-reviews.png)
+
+### Analytics Dashboard
+
+The analytics dashboard provides insights into player sentiment, review activity, prediction confidence, and sentiment trends over time.
+
+![Analytics Overview](screenshots/analytics-overview.png)
+
+![Sentiment Trends Over Time](screenshots/sentiment-over-time.png)
+
+![Analytics Dashboard Details](screenshots/analytics-details.png)
+
 ## Technology Stack
 | **Category** | **Technologies** |
 | --- | --- |
